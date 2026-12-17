@@ -1,0 +1,4 @@
+runner
+bishop
+bolt
+hallway rug

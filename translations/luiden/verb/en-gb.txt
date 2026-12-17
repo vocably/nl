@@ -1,0 +1,4 @@
+ring
+sound
+read
+be

@@ -1,0 +1,5 @@
+construire
+amarrer
+installer
+jouer
+constituer

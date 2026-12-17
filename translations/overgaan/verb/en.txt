@@ -1,0 +1,5 @@
+pass
+transition
+change
+shift
+ring

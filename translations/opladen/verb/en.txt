@@ -1,0 +1,4 @@
+charge
+load
+recharge
+energize
